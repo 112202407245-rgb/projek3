@@ -1,0 +1,390 @@
+<DOCTYPE html>
+    <html lang="id">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universitas Tugu Muda - Mengembangkan Generasi Unggul dan Berdaya Saing</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+    /* Menggunakan font Inter */
+    body {
+    font-family: 'Inter', sans-serif;
+    color: #333;
+    background-color: #f7f7f7; /* Background super terang */
+    }
+    /* Custom styles untuk monokrom */
+    .header-bg {
+    background-color: #e5e5e5; /* Biru terang untuk header */
+    padding: 2rem 0;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+    .header-title {
+    color: #111; /* Hitam pekat */
+    font-size: 2.5rem;
+    font-weight: 700;
+    }
+    .header-tagline {
+    color: #444; /* Biru gelap */
+    font-size: 1.1rem;
+    }
+    .nav-link {
+    padding: 0.5rem 1rem;
+    color: #333;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+    }
+    .nav-link:hover {
+    color: #111;
+    text-decoration: underline;
+    }
+    .content-section {
+    padding: 1rem 0;
+    border-bottom: 1px solid #ddd;
+    }
+    table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 1rem;
+    }
+    th, td {
+    border: 1px solid #000;
+    padding: 8px;
+    text-align: left;
+    }
+    th {
+    background-color: #d4d4d4; /* Abu-abu sedang untuk header tabel */
+    }
+    ul {
+    list-style: disc;
+    margin-left: 2rem;
+    padding-left: 1rem;
+    }
+    ol {
+    list-style: decimal;
+    margin-left: 2rem;
+    padding-left: 1rem;
+    }
+    /* Style untuk Calon Mahasiswa Baru table */
+    .maba-table img {
+    width: 100px;
+    height: auto;
+    }
+    </style>
+    </head>
+    <body id="atas" class="min-h-screen">
+    <div class="header-bg">
+    <div class="container mx-auto px-4 text-center">
+    <h1 class="header-title">Universitas Tugu Muda</h1>
+    <p class="header-tagline">Mengembangkan Generasi Unggul dan Berdaya Saing</p>
+    </div>
+    </div>
+    
+    <!-- Navigasi -->
+    <nav class="container mx-auto px-4 mb-8 text-center">
+    <div class="flex flex-wrap justify-center space-x-4 md:space-x-8">
+    <!-- Anchor Links (Same Page) -->
+    <a href="#profil" class="nav-link">Profil</a>
+    <a href="#fakultas-prodi" class="nav-link">Fakultas & Prodi</a>
+    <a href="#pendaftaran" class="nav-link">Pendaftaran MaBaru</a>
+    
+    <!-- External Links (New Tab/Window) -->
+    <a href="konsultasi.html" target="_blank" class="nav-link">Konsultasi</a>
+    <a href="berita.html" target="_blank" class="nav-link">Berita</a>
+    </div>
+    <hr class="mt-4 border-gray-500">
+    </nav>
+    
+    <main class="container mx-auto px-4 max-w-4xl">
+    
+    <!-- Profil Universitas Tugu Muda -->
+    <section id="profil" class="content-section">
+    <h2 class="text-2xl font-bold mb-4">Profil Universitas Tugu Muda</h2>
+    <p class="mb-4 text-justify">
+    Universitas Tugu Muda (UTM) merupakan perguruan tinggi yang hadir dengan semangat mencerdaskan kehidupan bangsa melalui pendidikan tinggi yang berkualitas. Berlokasi di kota yang penuh sejarah dan budaya, universitas ini berdiri sebagai simbol kemajuan dan dedikasi dalam mencetak generasi muda yang berdaya saing tinggi di tingkat nasional maupun internasional.
+    </p>
+    <p class="mb-4 text-justify">
+    Sebagai universitas modern, UTM menawarkan berbagai program studi yang dirancang sesuai kebutuhan dunia kerja dan perkembangan ilmu pengetahuan. Dengan kurikulum berbasis kompetensi, mahasiswa tidak hanya dibekali pengetahuan teoretis, tetapi juga keterampilan praktis serta soft skill yang relevan dengan era digital. Hal ini menjadikan lulusan UTM siap menghadapi tantangan global.
+    </p>
+    <p class="mb-4 text-justify">
+    Selain itu, Universitas Tugu Muda memiliki tenaga pengajar profesional yang berpengalaman di bidangnya. Fasilitas pembelajaran yang memadai, seperti laboratorium, perpustakaan, dan pusat kegiatan mahasiswa, turut mendukung terciptanya suasana akademik yang kondusif. Kehidupan kampus yang dinamis juga memberikan ruang bagi mahasiswa untuk mengembangkan diri melalui kegiatan organisasi, seni, dan olahraga.
+    </p>
+    <p class="mb-4 text-justify">
+    Dengan visi menjadi universitas unggul dan berdaya saing, UTM berkomitmen menghasilkan lulusan yang berintegritas, inovatif, dan peduli terhadap masyarakat. Melalui pendidikan, penelitian, dan pengabdian kepada masyarakat, Universitas Tugu Muda terus berupaya memberikan kontribusi nyata bagi pembangunan bangsa dan kesejahteraan masyarakat.
+    </p>
+    </section>
+    
+    <!-- Fakultas dan Program Studi -->
+    <section id="fakultas-prodi" class="content-section">
+    <h2 class="text-2xl font-bold mb-4">Fakultas Komputer</h2>
+    <p class="mb-4 text-justify">
+    Fakultas Ilmu Komputer Universitas Tugu Muda merupakan pusat pengembangan pendidikan, penelitian, dan inovasi di bidang teknologi informasi. Fakultas ini hadir untuk menjawab tantangan era digital dengan menyiapkan sumber daya manusia yang kompeten, kreatif, dan mampu bersaing di dunia kerja maupun dunia akademik.
+    </p>
+    <p class="mb-4 text-justify">
+    Dengan berbagai program studi seperti Sistem Informasi, Informatika, dan Teknologi Informasi, fakultas ini membekali mahasiswa dengan dasar ilmu komputer yang kuat, keterampilan pemrograman, pengelolaan data, hingga pemahaman tentang kecerdasan buatan, keamanan siber, dan pengembangan aplikasi. Kurikulum yang dirancang sesuai kebutuhan industri menjadikan lulusan siap terjun di berbagai bidang teknologi.
+    </p>
+    <p class="mb-4 text-justify">
+    Selain itu, Fakultas Ilmu Komputer didukung oleh dosen profesional dan praktisi industri yang berpengalaman. Mahasiswa juga difasilitasi dengan laboratorium komputer modern, jaringan internet yang memadai, serta akses pada sumber daya pembelajaran digital yang terus diperbarui.
+    </p>
+    <p class="mb-4 text-justify">
+    Dengan lingkungan akademik yang kondusif dan peluang riset yang luas, Fakultas Ilmu Komputer Universitas Tugu Muda berkomitmen untuk mencetak lulusan yang inovatif, berintegritas, dan mampu memberikan kontribusi nyata bagi perkembangan teknologi serta kemajuan bangsa.
+    </p>
+    
+    <h3 class="text-xl font-semibold mt-6 mb-2">Daftar Program Studi Fakultas Komputer</h3>
+    <div class="overflow-x-auto">
+    <table>
+    <thead>
+    <tr>
+    <th>No</th>
+    <th>Nama Program Studi</th>
+    <th>Jenjang</th>
+    <th>Titel</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+    <td>1</td>
+    <td>Teknik Informatika</td>
+    <td>Sarjana</td>
+    <td>S.Kom</td>
+    </tr>
+    <tr>
+    <td>2</td>
+    <td>Sistem Informasi</td>
+    <td>Sarjana</td>
+    <td>S.Kom</td>
+    </tr>
+    <tr>
+    <td>3</td>
+    <td>Desain Komunikasi Visual</td>
+    <td>Sarjana</td>
+    <td>S.IKom.</td>
+    </tr>
+    <tr>
+    <td>4</td>
+    <td>Teknik Informatika</td>
+    <td>Diploma</td>
+    <td>Amd.Kom</td>
+    </tr>
+    </tbody>
+    </table>
+    </div>
+    
+    <h3 class="text-xl font-semibold mt-6 mb-2">Mata Kuliah Secara Umum</h3>
+    <ul>
+    <li>Pemrograman Web</li>
+    <li>Kriptografi</li>
+    <li>Data Science</li>
+    <li>Dasar Menggambar</li>
+    </ul>
+    
+    <h3 class="text-xl font-semibold mt-6 mb-2">Keahlian</h3>
+    <ol class="list-decimal ml-8">
+    <li>Web Development</li>
+    <li>Keamanan Data</li>
+    <li>Animasi</li>
+    </ol>
+    
+    <h2 class="text-2xl font-bold mt-8 mb-4">Fakultas Ekonomi</h2>
+    <p class="mb-4 text-justify">
+    Fakultas Ekonomi Universitas Tugu Muda hadir untuk menjawab tantangan dunia bisnis dan perekonomian yang terus berkembang. Fakultas ini berkomitmen mencetak lulusan yang tidak hanya memahami teori ekonomi, tetapi juga mampu mengaplikasikan pengetahuan tersebut dalam praktik nyata di berbagai sektor, baik skala lokal, nasional, maupun internasional. Dengan kurikulum yang dirancang berbasis kebutuhan industri, mahasiswa Fakultas Ekonomi dibekali keterampilan analisis, manajerial, dan kewirausahaan. Hal ini menjadikan lulusan siap bersaing di dunia kerja, sekaligus memiliki kemampuan untuk menciptakan lapangan pekerjaan baru melalui inovasi dan usaha mandiri. Fakultas Ekonomi didukung oleh tenaga pengajar profesional yang berpengalaman di bidang akademik maupun praktisi industri. Selain itu, fasilitas penunjang, seperti laboratorium komputer, pusat studi bisnis, perpustakaan, serta program magang dengan mitra perusahaan memberikan pengalaman belajar yang komprehensif bagi mahasiswa. Dengan visi menjadi fakultas unggul di bidang ekonomi dan bisnis, Fakultas Ekonomi Universitas Tugu Muda berkomitmen menghasilkan lulusan yang berintegritas, adaptif terhadap perkembangan global, serta mampu memberikan kontribusi nyata bagi pembangunan ekonomi bangsa.
+    </p>
+    
+    <h3 class="text-xl font-semibold mt-6 mb-2">Daftar Program Studi Fakultas Ekonomi</h3>
+    <div class="overflow-x-auto">
+    <table>
+    <thead>
+    <tr>
+    <th>No</th>
+    <th>Nama Program Studi</th>
+    <th>Jenjang</th>
+    <th>Titel</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+    <td>1</td>
+    <td>Manajemen</td>
+    <td>Sarjana</td>
+    <td>S.M.</td>
+    </tr>
+    <tr>
+    <td>2</td>
+    <td>Akuntansi</td>
+    <td>Sarjana</td>
+    <td>S.Ak.</td>
+    </tr>
+    </tbody>
+    </table>
+    </div>
+    
+    <h3 class="text-xl font-semibold mt-6 mb-2">Mata Kuliah Secara Umum</h3>
+    <ul>
+    <li>Pengantar Ekonomi</li>
+    <li>Dasar Akuntansi</li>
+    <li>Komputer Bisnis</li>
+    </ul>
+    
+    <h3 class="text-xl font-semibold mt-6 mb-2">Keahlian</h3>
+    <ol class="list-decimal ml-8">
+    <li>Mahir Akuntansi</li>
+    <li>Mengelola Perusahaan</li>
+    <li>Komputer Akuntansi</li>
+    </ol>
+    </section>
+    
+    <!-- Pendaftaran Mahasiswa Baru -->
+    <section id="pendaftaran" class="content-section">
+    <h2 class="text-2xl font-bold mb-4">Pendaftaran Mahasiswa Baru</h2>
+    
+    <h3 class="text-xl font-semibold mt-6 mb-4">Isilah Formulir dibawah ini dengan benar</h3>
+    <form class="bg-gray-100 p-6 rounded-lg shadow-md mb-8 max-w-lg mx-auto border border-gray-400">
+    <div class="grid grid-cols-2 gap-4 items-center mb-2">
+    <label for="reg-nama" class="font-medium">1. Nama</label>
+    <input type="text" id="reg-nama" class="p-2 border border-gray-500 rounded-md w-full" placeholder="Nama Lengkap">
+    </div>
+    
+    <div class="grid grid-cols-2 gap-4 items-center mb-2">
+    <label for="reg-tempat-lahir" class="font-medium">2. Tempat Lahir</label>
+    <input type="text" id="reg-tempat-lahir" class="p-2 border border-gray-500 rounded-md w-full" placeholder="Kota/Kabupaten">
+    </div>
+    
+    <div class="grid grid-cols-2 gap-4 items-center mb-2">
+    <label for="reg-tanggal-lahir" class="font-medium">3. Tanggal Lahir</label>
+    <input type="text" id="reg-tanggal-lahir" class="p-2 border border-gray-500 rounded-md w-full" placeholder="mm/dd/yyyy">
+    </div>
+    
+    <div class="mb-2">
+    <label for="reg-alamat" class="font-medium block mb-1">4. Alamat</label>
+    <textarea id="reg-alamat" rows="3" class="p-2 border border-gray-500 rounded-md w-full" placeholder="Alamat lengkap"></textarea>
+    </div>
+    
+    <div class="grid grid-cols-2 gap-4 items-center mb-2">
+    <label for="reg-email" class="font-medium">5. Email</label>
+    <input type="email" id="reg-email" class="p-2 border border-gray-500 rounded-md w-full" placeholder="example@mail.com">
+    </div>
+    
+    <div class="grid grid-cols-2 gap-4 items-center mb-2">
+    <label for="reg-kota-kab" class="font-medium">6. Kota/Kabupaten</label>
+    <select id="reg-kota-kab" class="p-2 border border-gray-500 rounded-md w-full">
+    <option>Kota Semarang</option>
+    <option>Kota Solo</option>
+    <option>Kota Jakarta</option>
+    </select>
+    </div>
+    
+    <div class="grid grid-cols-2 gap-4 items-center mb-2">
+    <label for="reg-provinsi" class="font-medium">7. Propinsi</label>
+    <select id="reg-provinsi" class="p-2 border border-gray-500 rounded-md w-full">
+    <option>Jawa Tengah</option>
+    <option>Jawa Barat</option>
+    <option>DKI Jakarta</option>
+    </select>
+    </div>
+    
+    <div class="grid grid-cols-2 gap-4 items-center mb-4">
+    <label for="reg-ijazah" class="font-medium">8. Unggah Halaman depan Ijazah terakhir</label>
+    <input type="file" id="reg-ijazah" class="block w-full text-sm text-gray-500 file:mr-4 file:py-2 file:px-4 file:rounded-full file:border-0 file:text-sm file:font-semibold file:bg-gray-200 file:text-gray-700 hover:file:bg-gray-300">
+    </div>
+    
+    <!-- Tombol menjadi abu-abu gelap/hitam -->
+    <button type="submit" class="w-full bg-gray-800 text-white font-bold py-2 rounded-md hover:bg-gray-900 transition duration-300">Kirim</button>
+    </form>
+    
+    <h3 class="text-xl font-semibold mt-6 mb-4">Tutorial Pendaftaran Mahasiswa Baru</h3>
+    <p class="mb-4">Silahkan simak video di bawah ini</p>
+    <!-- Placeholder for video -->
+    <div class="bg-gray-300 text-gray-700 text-center p-12 mb-6 rounded-lg w-full max-w-xl mx-auto border border-gray-500">
+    [Placeholder Video: 0:00 / 58:28]
+    </div>
+    
+    <p class="mb-4">Silahkan simak rekaman suara di bawah ini</p>
+    <!-- Placeholder for audio -->
+    <div class="bg-gray-300 text-gray-700 text-center p-4 mb-8 rounded-lg w-full max-w-xl mx-auto border border-gray-500">
+    [Placeholder Audio: 0:00 / 30:32]
+    </div>
+    
+    <h3 class="text-xl font-bold mt-8 mb-4">Calon Mahasiswa Baru</h3>
+    <div class="overflow-x-auto maba-table">
+    <table>
+    <thead>
+    <tr>
+    <th>No</th>
+    <th>Nama</th>
+    <th>Program Studi</th>
+    <th>Foto</th>
+    </tr>
+    </thead>
+    <tbody>
+    <!-- Data Dummy 1 (Menggunakan placeholder monokrom) -->
+    <tr>
+    <td>1</td>
+    <td>Mada</td>
+    <td>Sistem Informasi</td>
+    <td>
+    <img src="https://placehold.co/100x100/999/ffffff?text=Mada" alt="Foto Mada" class="rounded-full mx-auto">
+    </td>
+    </tr>
+    <tr>
+    <td>2</td>
+    <td>Hindun</td>
+    <td>Akuntansi</td>
+    <td>
+    <img src="https://placehold.co/100x100/666/ffffff?text=Hindun" alt="Foto Hindun" class="rounded-full mx-auto">
+    </td>
+    </tr>
+    <!-- Data Dummy 2 (Duplikasi sesuai gambar) -->
+    <tr>
+    <td>1</td>
+    <td>Mada</td>
+    <td>Sistem Informasi</td>
+    <td>
+    <img src="https://placehold.co/100x100/999/ffffff?text=Mada" alt="Foto Mada" class="rounded-full mx-auto">
+    </td>
+    </tr>
+    <tr>
+    <td>2</td>
+    <td>Hindun</td>
+    <td>Akuntansi</td>
+    <td>
+    <img src="https://placehold.co/100x100/666/ffffff?text=Hindun" alt="Foto Hindun" class="rounded-full mx-auto">
+    </td>
+    </tr>
+    <!-- Data Dummy 3 (Duplikasi sesuai gambar) -->
+    <tr>
+    <td>1</td>
+    <td>Mada</td>
+    <td>Sistem Informasi</td>
+    <td>
+    <img src="https://placehold.co/100x100/999/ffffff?text=Mada" alt="Foto Mada" class="rounded-full mx-auto">
+    </td>
+    </tr>
+    <tr>
+    <td>2</td>
+    <td>Hindun</td>
+    <td>Akuntansi</td>
+    <td>
+    <img src="https://placehold.co/100x100/666/ffffff?text=Hindun" alt="Foto Hindun" class="rounded-full mx-auto">
+    </td>
+    </tr>
+    </tbody>
+    </table>
+    </div>
+    
+    <p class="mt-8 text-center"><a href="#atas" class="text-gray-700 hover:text-black hover:underline font-semibold">Kembali ke Atas</a></p>
+    </section>
+    
+    </main>
+    
+    <!-- Footer -->
+    <footer class="mt-12 py-4 bg-gray-200 text-center text-sm border-t border-gray-400">
+    <hr class="border-gray-500 mb-2 max-w-lg mx-auto">
+    <p>&copy; 2025 - Universitas Tugu Muda</p>
+    <!-- Identitas Anda sesuai permintaan -->
+    <p class="mt-1 font-semibold">NIM:A12.2024.07245 - Nama:MUHAMMAD ALFARIS FAIRUZA</p>
+    </footer>
+    
+    </body>
+    </html>
